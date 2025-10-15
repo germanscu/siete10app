@@ -15,7 +15,7 @@ class CustomTextField extends StatelessWidget {
   final String label;
 
   const CustomTextField({
-    Key? key,
+    super.key,
     this.hintText,
     this.textEditingController,
     this.isObsecure = false,
@@ -23,7 +23,7 @@ class CustomTextField extends StatelessWidget {
     this.inputType,
     this.prefix,
     required this.label,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -96,7 +96,7 @@ class CustomCircleTextField extends StatelessWidget {
   final String label;
 
   const CustomCircleTextField({
-    Key? key,
+    super.key,
     this.hintText,
     this.textEditingController,
     this.isObsecure = false,
@@ -104,7 +104,7 @@ class CustomCircleTextField extends StatelessWidget {
     this.inputType,
     this.prefix,
     required this.label,
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {
