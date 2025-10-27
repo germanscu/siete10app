@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
-
 import 'config/textstyle.dart';
 import 'view/splash/splash_screen.dart';
 
